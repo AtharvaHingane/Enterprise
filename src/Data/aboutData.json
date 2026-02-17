@@ -1,0 +1,67 @@
+[
+    {
+        "color": "#060010",
+        "title": "Our Mission",
+        "description": "Empowering enterprises with next-gen tech.",
+        "label": "Purpose",
+        "tags": [
+            "Innovation",
+            "Impact"
+        ]
+    },
+    {
+        "color": "#060010",
+        "title": "Global Vision",
+        "description": "Connecting businesses across borders seamlessly.",
+        "label": "Future",
+        "tags": [
+            "Borderless",
+            "Scalable"
+        ]
+    },
+    {
+        "color": "#060010",
+        "title": "Leadership Team",
+        "description": "Visionaries driving digital transformation.",
+        "label": "People",
+        "tags": [
+            "Experts",
+            "Leaders"
+        ],
+        "tagLayout": "column"
+    },
+    {
+        "color": "#060010",
+        "title": "Core Values",
+        "description": "Integrity, innovation, and excellence.",
+        "label": "Culture",
+        "tags": [
+            "Trust",
+            "Quality",
+            "Ethics"
+        ],
+        "tagLayout": "column"
+    },
+    {
+        "color": "#060010",
+        "title": "History",
+        "description": "A decade of pioneering solutions.",
+        "label": "Legacy",
+        "tags": [
+            "Est. 2015",
+            "Growth"
+        ]
+    },
+    {
+        "color": "#060010",
+        "title": "Join Us",
+        "description": "Build the future with us.",
+        "label": "Careers",
+        "tags": [
+            "Hiring",
+            "Remote"
+            
+        ]
+        
+    }
+] 

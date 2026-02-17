@@ -1,0 +1,68 @@
+[
+    {
+        "color": "#060010",
+        "title": "Market Analysis",
+        "description": "Data-driven insights for growth.",
+        "label": "Strategy",
+        "tags": [
+            "Growth",
+            "Data"
+        ]
+    },
+    {
+        "color": "#060010",
+        "title": "Executive Dashboard",
+        "description": "Real-time performance command center.",
+        "label": "Overview",
+        "tags": [
+            "KPIs",
+            "Real-time"
+        ]
+    },
+    {
+        "color": "#060010",
+        "title": "Enterprise Collab",
+        "description": "Seamless cross-team innovation.",
+        "label": "Synergy",
+        "tags": [
+            "Cross-Functional",
+            "Real-Time Sync",
+            "Remote Ready",
+            "Team Alignment"
+        ],
+        "tagLayout": "column"
+    },
+    {
+        "color": "#060010",
+        "title": "Workflow Automation",
+        "description": "Automate tasks for max efficiency.",
+        "label": "Efficiency",
+        "tags": [
+            "Process Opt.",
+            "AI Driven",
+            "Smart Flows",
+            "Cost Reduction"
+        ],
+        "tagLayout": "column"
+    },
+    {
+        "color": "#060010",
+        "title": "Scalable Integration",
+        "description": "Unified scalable ecosystem.",
+        "label": "Scalability",
+        "tags": [
+            "API-First",
+            "Modular"
+        ]
+    },
+    {
+        "color": "#060010",
+        "title": "Cyber Security",
+        "description": "Military-grade digital protection.",
+        "label": "Security",
+        "tags": [
+            "Encryption",
+            "Compliance"
+        ]
+    }
+]

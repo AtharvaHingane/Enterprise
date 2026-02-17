@@ -1,0 +1,62 @@
+[
+    {
+        "title": "Digital Transformation",
+        "description": "Reinvent your business processes with cutting-edge digital solutions.",
+        "details": "We help legacy businesses migrate to modern cloud infrastructures, automating workflows and unlocking new revenue streams through digitalization.",
+        "tags": [
+            "Cloud Migration",
+            "Process Automation",
+            "Legacy Modernization"
+        ]
+    },
+    {
+        "title": "Data Analytics & AI",
+        "description": "Turn raw data into actionable strategic insights.",
+        "details": "Leverage machine learning algorithms and predictive analytics to understand market trends, optimize operations, and personalize customer experiences.",
+        "tags": [
+            "Predictive Modeling",
+            "Big Data",
+            "Business Intelligence"
+        ]
+    },
+    {
+        "title": "Cybersecurity Solutions",
+        "description": "Fortify your enterprise against evolving digital threats.",
+        "details": "From penetration testing to real-time threat monitoring, our military-grade security protocols ensure your data remains uncompromisingly secure.",
+        "tags": [
+            "Threat Detection",
+            "Compliance",
+            "Network Security"
+        ]
+    },
+    {
+        "title": "Custom Software Development",
+        "description": "Tailored software built specifically for your unique needs.",
+        "details": "Whether it's a high-performance mobile app or a complex internal ERP system, our full-stack team delivers scalable, robust code.",
+        "tags": [
+            "Full-Stack",
+            "Mobile Apps",
+            "Enterprise Software"
+        ]
+    },
+    {
+        "title": "Cloud Infrastructure",
+        "description": "Scalable, resilient cloud architectures for modern enterprises.",
+        "details": "We design and manage secure cloud environments on AWS, Azure, and Google Cloud, ensuring high availability and cost-efficiency.",
+        "tags": [
+            "AWS / Azure",
+            "DevOps",
+            "Scalability"
+        ]
+    },
+    {
+        "title": "Strategic IT Consulting",
+        "description": "Expert guidance to navigate the complex technology landscape.",
+        "details": "Our veteran consultants act as your dedicated CIOs, helping you align technology investments with long-term business goals.",
+        "tags": [
+            "Tech Roadmap",
+            "Risk Management",
+            "Optimization"
+        ]
+    }
+]
